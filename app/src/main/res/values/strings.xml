@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MyAnimeList</string>
+
+    <string name="home_menu">Home</string>
+    <string name="favorite_menu">Favorite</string>
+    <string name="profile_menu">Profile</string>
+    <string name="data_not_found">Data does not exist</string>
+    <string name="back_button">Back</string>
+    <string name="favorite_anime">Favorite</string>
+    <string name="synopsis_anime">Synopsis</string>
+    <string name="genre_anime">Genre:</string>
+    <string name="search_anime">Search</string>
+    <string name="profile_image">Tri Yulianto</string>
+    <string name="profile_name">Tri Yulianto</string>
+    <string name="profile_email">ytri1_impossible1@student.uns.ac.id</string>
+</resources>
